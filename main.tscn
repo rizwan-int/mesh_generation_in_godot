@@ -1,0 +1,21 @@
+[gd_scene format=4 uid="uid://bftpvsres7c8b"]
+
+[ext_resource type="Script" uid="uid://dffghk0q7culg" path="res://mesh_gen.gd" id="1_ig7tw"]
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_ig7tw"]
+_surfaces = [{
+"aabb": AABB(0, 0, 0, 1, 1, 1),
+"format": 34359742465,
+"index_count": 36,
+"index_data": PackedByteArray("AAABAAIAAAACAAMAAwACAAcAAgAGAAcAAgABAAYAAQAFAAYAAQAEAAUAAQAAAAQAAAADAAcABAAAAAcABgAFAAQABAAHAAYA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 8,
+"vertex_data": PackedByteArray("AAAAAAAAgD8AAAAAAACAPwAAgD8AAAAAAACAPwAAgD8AAIA/AAAAAAAAgD8AAIA/AAAAAAAAAAAAAAAAAACAPwAAAAAAAAAAAACAPwAAAAAAAIA/AAAAAAAAAAAAAIA/")
+}]
+
+[node name="Main" type="Node" unique_id=36431710]
+
+[node name="Mesh" type="MeshInstance3D" parent="." unique_id=1636193081]
+mesh = SubResource("ArrayMesh_ig7tw")
+script = ExtResource("1_ig7tw")
